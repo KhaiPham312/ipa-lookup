@@ -1,0 +1,6 @@
+{
+  "name": "IPA Lookup",
+  "description": "Look up English IPA, definitions, and pronunciation from the top bar",
+  "uuid": "ipa-lookup@klair",
+  "shell-version": ["45", "46", "47", "48", "49", "50"]
+}
